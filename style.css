@@ -1,0 +1,84 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+nav {
+  background-color: black;
+}
+p, #Shrouk button{
+  padding: 10px;
+}
+header {
+  background-image: url(/Screenshot_٢٠٢٥٠٧٠٨-١٣١٦٠٤~2.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 20px;
+  background-position: center;
+  animation-name: cars;
+  animation-duration: 4s;
+  animation-iteration-count: infinite;
+}
+@keyframes cars{
+ 0% {
+  background-image: url(/Screenshot_٢٠٢٥٠٧٠٨-١٣١٦٠٤~2.png);
+  }
+  50% {
+    background-image: url(/Screenshot_٢٠٢٥٠٧١٢-٠١٥٦٤٦.png);
+  }
+  100%{
+  background-image: url(/Screenshot_٢٠٢٥٠٧١٢-٠١٥٣٥١.png);
+  } 
+}
+#text, p {
+  text-align: center;
+}
+b {
+  background-color: red;
+  padding: 5px 20px;
+  border-bottom-right-radius: 35%;
+  border-top-right-radius: 35%;
+  border-top-left-radius: 35%;
+}
+form {
+  background-color: white;
+  width: 30%;
+  margin: 70px;
+  padding: 30px;
+}
+span, label {
+  color: #A6A9C4;
+}
+select {
+  width: 85%;
+  padding: 5px 10px;
+}
+.Sh {
+  display: flex;
+  gap: 30px;
+}
+form button {
+  background-color: red;
+  width: 100%;
+  border: none;
+}
+#Shrouk {
+  background-color: black;
+  width: 42%;
+  display: flex;
+  border-radius: 15%;
+  margin-left: 50%;
+}
+form button, #Shrouk {
+  padding: 20px;
+}
+#Shrouk:hover {
+  margin-left:-5px;
+}
+#Shrouk button {
+  background-color: #36CA41;
+  border-radius: 50px;
+  margin-left: 30px;
+}
+p, #text, button, span {
+  color: white;
+}
